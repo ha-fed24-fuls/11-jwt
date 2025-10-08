@@ -4,10 +4,30 @@
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<title> JWT demo </title>
+	<link rel="stylesheet" href="style.css">
+	<script type="module" src="script.js"></script>
 </head>
 <body>
 
-	<h1> JWT demo </h1>
+	<h1> Demo autentisering med JWT </h1>
+
+	<div class="form">
+		<input id="username" type="text" placeholder="username">
+		<input id="password" type="password" value="1234">
+		<button id="login-button"> Logga in / Registrera </button>
+	</div>
+
+	<div class="form hidden">
+		<p> Du är inloggad som: <code>User1</code> </p>
+		<button> Logga ut </button>
+	</div>
+
+
+	<div class="form">
+		<button id="public-button"> GET /public </button>
+		<button id="secret-button"> GET /secret </button>
+		<p id="output"> Ingen data från varken public eller secret... </p>
+	</div>
 
 </body>
 </html>
