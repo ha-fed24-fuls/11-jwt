@@ -13,7 +13,7 @@ const logger: RequestHandler = (req, res, next) => {
 
 app.use('/', logger)
 app.use(express.json())  // Express kan inte hantera BODY annars
-// kom ihåg - statiska filer!
+app.use(express.static('./frontend/'))
 
 
 
